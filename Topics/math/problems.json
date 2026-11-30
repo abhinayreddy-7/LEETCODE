@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-11-30T06:11:52.561Z",
+  "updatedAt": "2026-11-30T06:12:02.923Z",
   "problems": [
     {
       "frontendId": "258",
@@ -24,6 +24,26 @@
           "path": "0258-add-digits/0258-add-digits.cpp",
           "sha": "8f17ec6d7e8c8146a9f293518eb6ac54f8b2393b",
           "lastSyncedAt": "2026-11-30T06:11:23.309Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "326",
+      "title": "Power of Three",
+      "slug": "power-of-three",
+      "problemName": "0326-power-of-three",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/power-of-three/",
+      "folderPath": "0326-power-of-three/",
+      "readmePath": "0326-power-of-three/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0326-power-of-three.cpp",
+          "path": "0326-power-of-three/0326-power-of-three.cpp",
+          "sha": "f7790151982a755e8396ba7e6e056537ad8cb38b",
+          "lastSyncedAt": "2026-11-30T06:12:02.923Z"
         }
       ]
     },
