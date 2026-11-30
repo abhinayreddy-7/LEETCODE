@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-11-30T06:11:52.561Z",
+  "updatedAt": "2026-11-30T06:12:09.688Z",
   "problems": [
     {
       "frontendId": "190",
@@ -44,6 +44,26 @@
           "path": "0191-number-of-1-bits/0191-number-of-1-bits.cpp",
           "sha": "cf68509985aea01c4d46f485399669f1ba107754",
           "lastSyncedAt": "2026-11-30T06:08:36.357Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "231",
+      "title": "Power of Two",
+      "slug": "power-of-two",
+      "problemName": "0231-power-of-two",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/power-of-two/",
+      "folderPath": "0231-power-of-two/",
+      "readmePath": "0231-power-of-two/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0231-power-of-two.cpp",
+          "path": "0231-power-of-two/0231-power-of-two.cpp",
+          "sha": "f56b903454fc5ef12a0fc88a362b078be1e1f31c",
+          "lastSyncedAt": "2026-11-30T06:12:09.688Z"
         }
       ]
     },
