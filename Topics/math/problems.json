@@ -5,8 +5,28 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-11-30T06:06:43.309Z",
+  "updatedAt": "2026-11-30T06:11:23.309Z",
   "problems": [
+    {
+      "frontendId": "258",
+      "title": "Add Digits",
+      "slug": "add-digits",
+      "problemName": "0258-add-digits",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/add-digits/",
+      "folderPath": "0258-add-digits/",
+      "readmePath": "0258-add-digits/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0258-add-digits.cpp",
+          "path": "0258-add-digits/0258-add-digits.cpp",
+          "sha": "8f17ec6d7e8c8146a9f293518eb6ac54f8b2393b",
+          "lastSyncedAt": "2026-11-30T06:11:23.309Z"
+        }
+      ]
+    },
     {
       "frontendId": "372",
       "title": "Super Pow",
