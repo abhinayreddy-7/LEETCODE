@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-11-30T06:37:07.229Z",
+  "updatedAt": "2026-11-30T06:39:11.104Z",
   "problems": [
     {
       "frontendId": "190",
@@ -104,6 +104,26 @@
           "path": "1342-number-of-steps-to-reduce-a-number-to-zero/1342-number-of-steps-to-reduce-a-number-to-zero.cpp",
           "sha": "22c7df09f469f597d683840b8146a827d3004d8c",
           "lastSyncedAt": "2026-11-30T06:36:48.365Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1763",
+      "title": "Longest Nice Substring",
+      "slug": "longest-nice-substring",
+      "problemName": "1763-longest-nice-substring",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-nice-substring/",
+      "folderPath": "1763-longest-nice-substring/",
+      "readmePath": "1763-longest-nice-substring/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1763-longest-nice-substring.cpp",
+          "path": "1763-longest-nice-substring/1763-longest-nice-substring.cpp",
+          "sha": "636626dcfa3b111c4ee84cf54e7b9249d7f3bf72",
+          "lastSyncedAt": "2026-11-30T06:39:11.104Z"
         }
       ]
     }
