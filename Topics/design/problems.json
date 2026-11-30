@@ -5,7 +5,7 @@
     "name": "Design",
     "tagId": "25"
   },
-  "updatedAt": "2026-11-30T06:07:46.207Z",
+  "updatedAt": "2026-11-30T06:19:49.767Z",
   "problems": [
     {
       "frontendId": "307",
@@ -23,7 +23,7 @@
           "filename": "0307-range-sum-query-mutable.cpp",
           "path": "0307-range-sum-query-mutable/0307-range-sum-query-mutable.cpp",
           "sha": "8842e7a55bf690b254b3cfc34dbc0c39bbd05dce",
-          "lastSyncedAt": "2026-11-30T06:07:46.207Z"
+          "lastSyncedAt": "2026-11-30T06:19:49.767Z"
         }
       ]
     }
