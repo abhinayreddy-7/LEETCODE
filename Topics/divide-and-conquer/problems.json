@@ -5,7 +5,7 @@
     "name": "Divide and Conquer",
     "tagId": "12"
   },
-  "updatedAt": "2026-11-30T06:35:42.509Z",
+  "updatedAt": "2026-11-30T06:35:52.212Z",
   "problems": [
     {
       "frontendId": "53",
@@ -63,7 +63,7 @@
           "filename": "0106-construct-binary-tree-from-inorder-and-postorder-traversal.cpp",
           "path": "0106-construct-binary-tree-from-inorder-and-postorder-traversal/0106-construct-binary-tree-from-inorder-and-postorder-traversal.cpp",
           "sha": "ca23e7870b78af84645cf775d8520147ae57ce7e",
-          "lastSyncedAt": "2026-11-30T06:21:21.068Z"
+          "lastSyncedAt": "2026-11-30T06:35:52.212Z"
         }
       ]
     },
