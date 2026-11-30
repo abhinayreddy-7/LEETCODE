@@ -5,7 +5,7 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-11-30T06:36:38.398Z",
+  "updatedAt": "2026-11-30T06:38:10.920Z",
   "problems": [
     {
       "frontendId": "258",
@@ -44,6 +44,26 @@
           "path": "0657-robot-return-to-origin/0657-robot-return-to-origin.cpp",
           "sha": "e25cf8eec2c2571f1cc2dfc3828453bb1765f1e4",
           "lastSyncedAt": "2026-11-30T06:36:18.057Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3653",
+      "title": "XOR After Range Multiplication Queries I",
+      "slug": "xor-after-range-multiplication-queries-i",
+      "problemName": "3653-xor-after-range-multiplication-queries-i",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/xor-after-range-multiplication-queries-i/",
+      "folderPath": "3653-xor-after-range-multiplication-queries-i/",
+      "readmePath": "3653-xor-after-range-multiplication-queries-i/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3653-xor-after-range-multiplication-queries-i.cpp",
+          "path": "3653-xor-after-range-multiplication-queries-i/3653-xor-after-range-multiplication-queries-i.cpp",
+          "sha": "23f235cc2f5598022f3a00b2469b6081fc9c1d38",
+          "lastSyncedAt": "2026-11-30T06:38:10.920Z"
         }
       ]
     }
