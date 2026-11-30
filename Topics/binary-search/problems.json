@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-11-30T06:08:07.561Z",
+  "updatedAt": "2026-11-30T06:12:42.988Z",
   "problems": [
     {
       "frontendId": "240",
@@ -24,6 +24,26 @@
           "path": "0240-search-a-2d-matrix-ii/0240-search-a-2d-matrix-ii.cpp",
           "sha": "9cf092259571c5208bcc0886e2728823e714e879",
           "lastSyncedAt": "2026-11-30T06:08:07.561Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3759",
+      "title": "Count Elements With at Least K Greater Values",
+      "slug": "count-elements-with-at-least-k-greater-values",
+      "problemName": "3759-count-elements-with-at-least-k-greater-values",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/count-elements-with-at-least-k-greater-values/",
+      "folderPath": "3759-count-elements-with-at-least-k-greater-values/",
+      "readmePath": "3759-count-elements-with-at-least-k-greater-values/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3759-count-elements-with-at-least-k-greater-values.cpp",
+          "path": "3759-count-elements-with-at-least-k-greater-values/3759-count-elements-with-at-least-k-greater-values.cpp",
+          "sha": "0a2369e884be90816f61ed1a9cfea57822a84907",
+          "lastSyncedAt": "2026-11-30T06:12:42.988Z"
         }
       ]
     }
