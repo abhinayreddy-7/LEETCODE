@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-11-30T06:21:48.398Z",
+  "updatedAt": "2026-11-30T06:33:28.759Z",
   "problems": [
     {
       "frontendId": "14",
@@ -43,7 +43,7 @@
           "filename": "0395-longest-substring-with-at-least-k-repeating-characters.cpp",
           "path": "0395-longest-substring-with-at-least-k-repeating-characters/0395-longest-substring-with-at-least-k-repeating-characters.cpp",
           "sha": "ae1d4b84fc859a0a61453a63ce1725b1cf0fbec2",
-          "lastSyncedAt": "2026-11-30T06:17:39.704Z"
+          "lastSyncedAt": "2026-11-30T06:33:28.759Z"
         }
       ]
     },
