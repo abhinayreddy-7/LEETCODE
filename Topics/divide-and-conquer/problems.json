@@ -5,7 +5,7 @@
     "name": "Divide and Conquer",
     "tagId": "12"
   },
-  "updatedAt": "2026-11-30T06:39:26.017Z",
+  "updatedAt": "2026-11-30T06:39:46.660Z",
   "problems": [
     {
       "frontendId": "53",
@@ -324,6 +324,26 @@
           "path": "0395-longest-substring-with-at-least-k-repeating-characters/0395-longest-substring-with-at-least-k-repeating-characters.cpp",
           "sha": "ae1d4b84fc859a0a61453a63ce1725b1cf0fbec2",
           "lastSyncedAt": "2026-11-30T06:33:28.759Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1382",
+      "title": "Balance a Binary Search Tree",
+      "slug": "balance-a-binary-search-tree",
+      "problemName": "1382-balance-a-binary-search-tree",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/balance-a-binary-search-tree/",
+      "folderPath": "1382-balance-a-binary-search-tree/",
+      "readmePath": "1382-balance-a-binary-search-tree/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1382-balance-a-binary-search-tree.cpp",
+          "path": "1382-balance-a-binary-search-tree/1382-balance-a-binary-search-tree.cpp",
+          "sha": "3223967184dfdfea6dab65606eca5c1920f50873",
+          "lastSyncedAt": "2026-11-30T06:39:46.660Z"
         }
       ]
     },
