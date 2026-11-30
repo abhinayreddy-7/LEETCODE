@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-11-30T06:38:34.042Z",
+  "updatedAt": "2026-11-30T06:38:54.852Z",
   "problems": [
     {
       "frontendId": "14",
@@ -84,6 +84,26 @@
           "path": "1108-defanging-an-ip-address/1108-defanging-an-ip-address.cpp",
           "sha": "89db61befcba9bb41f5fb75724293201e4d6c91f",
           "lastSyncedAt": "2026-11-30T06:36:24.223Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1985",
+      "title": "Find the Kth Largest Integer in the Array",
+      "slug": "find-the-kth-largest-integer-in-the-array",
+      "problemName": "1985-find-the-kth-largest-integer-in-the-array",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/find-the-kth-largest-integer-in-the-array/",
+      "folderPath": "1985-find-the-kth-largest-integer-in-the-array/",
+      "readmePath": "1985-find-the-kth-largest-integer-in-the-array/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1985-find-the-kth-largest-integer-in-the-array.cpp",
+          "path": "1985-find-the-kth-largest-integer-in-the-array/1985-find-the-kth-largest-integer-in-the-array.cpp",
+          "sha": "4fd07a66a2f861bba8175a5baff2daf00a581a06",
+          "lastSyncedAt": "2026-11-30T06:38:54.852Z"
         }
       ]
     },
