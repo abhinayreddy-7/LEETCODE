@@ -5,8 +5,28 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-11-30T06:12:02.923Z",
+  "updatedAt": "2026-11-30T06:12:09.688Z",
   "problems": [
+    {
+      "frontendId": "231",
+      "title": "Power of Two",
+      "slug": "power-of-two",
+      "problemName": "0231-power-of-two",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/power-of-two/",
+      "folderPath": "0231-power-of-two/",
+      "readmePath": "0231-power-of-two/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0231-power-of-two.cpp",
+          "path": "0231-power-of-two/0231-power-of-two.cpp",
+          "sha": "f56b903454fc5ef12a0fc88a362b078be1e1f31c",
+          "lastSyncedAt": "2026-11-30T06:12:09.688Z"
+        }
+      ]
+    },
     {
       "frontendId": "258",
       "title": "Add Digits",
