@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-11-30T06:36:38.398Z",
+  "updatedAt": "2026-11-30T06:36:45.944Z",
   "problems": [
     {
       "frontendId": "66",
@@ -183,7 +183,7 @@
           "filename": "2520-count-the-digits-that-divide-a-number.cpp",
           "path": "2520-count-the-digits-that-divide-a-number/2520-count-the-digits-that-divide-a-number.cpp",
           "sha": "7a70909dadf297d38c6296a7c9858a26bc0c99c6",
-          "lastSyncedAt": "2026-11-30T06:11:35.272Z"
+          "lastSyncedAt": "2026-11-30T06:36:45.944Z"
         }
       ]
     }
