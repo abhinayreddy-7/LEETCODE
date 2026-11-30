@@ -5,7 +5,7 @@
     "name": "Divide and Conquer",
     "tagId": "12"
   },
-  "updatedAt": "2026-11-30T06:20:14.193Z",
+  "updatedAt": "2026-11-30T06:20:24.570Z",
   "problems": [
     {
       "frontendId": "53",
@@ -183,7 +183,7 @@
           "filename": "0191-number-of-1-bits.cpp",
           "path": "0191-number-of-1-bits/0191-number-of-1-bits.cpp",
           "sha": "cf68509985aea01c4d46f485399669f1ba107754",
-          "lastSyncedAt": "2026-11-30T06:08:36.357Z"
+          "lastSyncedAt": "2026-11-30T06:20:24.570Z"
         }
       ]
     },
