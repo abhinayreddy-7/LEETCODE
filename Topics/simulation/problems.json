@@ -5,7 +5,7 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-11-30T06:36:18.057Z",
+  "updatedAt": "2026-11-30T06:36:38.398Z",
   "problems": [
     {
       "frontendId": "258",
@@ -23,7 +23,7 @@
           "filename": "0258-add-digits.cpp",
           "path": "0258-add-digits/0258-add-digits.cpp",
           "sha": "8f17ec6d7e8c8146a9f293518eb6ac54f8b2393b",
-          "lastSyncedAt": "2026-11-30T06:11:23.309Z"
+          "lastSyncedAt": "2026-11-30T06:36:38.398Z"
         }
       ]
     },
