@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "stack",
+    "name": "Stack",
+    "tagId": "15"
+  },
+  "updatedAt": "2026-11-30T06:42:25.204Z",
+  "problems": [
+    {
+      "frontendId": "654",
+      "title": "Maximum Binary Tree",
+      "slug": "maximum-binary-tree",
+      "problemName": "0654-maximum-binary-tree",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-binary-tree/",
+      "folderPath": "0654-maximum-binary-tree/",
+      "readmePath": "0654-maximum-binary-tree/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0654-maximum-binary-tree.cpp",
+          "path": "0654-maximum-binary-tree/0654-maximum-binary-tree.cpp",
+          "sha": "e8927447190a4fd0102a58f861912fb9a2572358",
+          "lastSyncedAt": "2026-11-30T06:42:25.204Z"
+        }
+      ]
+    }
+  ]
+}
