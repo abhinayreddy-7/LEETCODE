@@ -5,7 +5,7 @@
     "name": "Segment Tree",
     "tagId": "29"
   },
-  "updatedAt": "2026-11-30T06:37:43.452Z",
+  "updatedAt": "2026-11-30T06:37:58.441Z",
   "problems": [
     {
       "frontendId": "307",
@@ -24,6 +24,26 @@
           "path": "0307-range-sum-query-mutable/0307-range-sum-query-mutable.cpp",
           "sha": "8842e7a55bf690b254b3cfc34dbc0c39bbd05dce",
           "lastSyncedAt": "2026-11-30T06:34:19.956Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3719",
+      "title": "Longest Balanced Subarray I",
+      "slug": "longest-balanced-subarray-i",
+      "problemName": "3719-longest-balanced-subarray-i",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-balanced-subarray-i/",
+      "folderPath": "3719-longest-balanced-subarray-i/",
+      "readmePath": "3719-longest-balanced-subarray-i/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3719-longest-balanced-subarray-i.cpp",
+          "path": "3719-longest-balanced-subarray-i/3719-longest-balanced-subarray-i.cpp",
+          "sha": "e196218e539c4fd88d3b56a23550bbe55d1f6cf7",
+          "lastSyncedAt": "2026-11-30T06:37:58.441Z"
         }
       ]
     },
