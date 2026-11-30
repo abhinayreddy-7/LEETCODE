@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-11-30T06:11:23.309Z",
+  "updatedAt": "2026-11-30T06:11:35.272Z",
   "problems": [
     {
       "frontendId": "258",
@@ -44,6 +44,26 @@
           "path": "0372-super-pow/0372-super-pow.cpp",
           "sha": "96e472c37be7de725212bc827d8b3d2407c30455",
           "lastSyncedAt": "2026-11-30T06:06:43.309Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2520",
+      "title": "Count the Digits That Divide a Number",
+      "slug": "count-the-digits-that-divide-a-number",
+      "problemName": "2520-count-the-digits-that-divide-a-number",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/count-the-digits-that-divide-a-number/",
+      "folderPath": "2520-count-the-digits-that-divide-a-number/",
+      "readmePath": "2520-count-the-digits-that-divide-a-number/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2520-count-the-digits-that-divide-a-number.cpp",
+          "path": "2520-count-the-digits-that-divide-a-number/2520-count-the-digits-that-divide-a-number.cpp",
+          "sha": "7a70909dadf297d38c6296a7c9858a26bc0c99c6",
+          "lastSyncedAt": "2026-11-30T06:11:35.272Z"
         }
       ]
     }
