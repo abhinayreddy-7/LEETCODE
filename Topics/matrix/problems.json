@@ -5,7 +5,7 @@
     "name": "Matrix",
     "tagId": "61053"
   },
-  "updatedAt": "2026-11-30T06:34:35.859Z",
+  "updatedAt": "2026-11-30T06:38:23.680Z",
   "problems": [
     {
       "frontendId": "240",
@@ -24,6 +24,26 @@
           "path": "0240-search-a-2d-matrix-ii/0240-search-a-2d-matrix-ii.cpp",
           "sha": "9cf092259571c5208bcc0886e2728823e714e879",
           "lastSyncedAt": "2026-11-30T06:34:35.859Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3537",
+      "title": "Fill a Special Grid",
+      "slug": "fill-a-special-grid",
+      "problemName": "3537-fill-a-special-grid",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/fill-a-special-grid/",
+      "folderPath": "3537-fill-a-special-grid/",
+      "readmePath": "3537-fill-a-special-grid/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3537-fill-a-special-grid.cpp",
+          "path": "3537-fill-a-special-grid/3537-fill-a-special-grid.cpp",
+          "sha": "dc9212542555295d5c1e34f1e2f04628753e31e9",
+          "lastSyncedAt": "2026-11-30T06:38:23.680Z"
         }
       ]
     }
