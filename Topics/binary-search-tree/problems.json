@@ -5,7 +5,7 @@
     "name": "Binary Search Tree",
     "tagId": "30"
   },
-  "updatedAt": "2026-11-30T06:35:42.509Z",
+  "updatedAt": "2026-11-30T06:39:46.660Z",
   "problems": [
     {
       "frontendId": "108",
@@ -44,6 +44,26 @@
           "path": "0109-convert-sorted-list-to-binary-search-tree/0109-convert-sorted-list-to-binary-search-tree.cpp",
           "sha": "6f055b8762f077f5ab24646969fc8fa30fc01f86",
           "lastSyncedAt": "2026-11-30T06:35:30.625Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1382",
+      "title": "Balance a Binary Search Tree",
+      "slug": "balance-a-binary-search-tree",
+      "problemName": "1382-balance-a-binary-search-tree",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/balance-a-binary-search-tree/",
+      "folderPath": "1382-balance-a-binary-search-tree/",
+      "readmePath": "1382-balance-a-binary-search-tree/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1382-balance-a-binary-search-tree.cpp",
+          "path": "1382-balance-a-binary-search-tree/1382-balance-a-binary-search-tree.cpp",
+          "sha": "3223967184dfdfea6dab65606eca5c1920f50873",
+          "lastSyncedAt": "2026-11-30T06:39:46.660Z"
         }
       ]
     }
