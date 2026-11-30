@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-11-30T06:06:29.750Z",
+  "updatedAt": "2026-11-30T06:10:42.773Z",
   "problems": [
     {
       "frontendId": "395",
@@ -24,6 +24,26 @@
           "path": "0395-longest-substring-with-at-least-k-repeating-characters/0395-longest-substring-with-at-least-k-repeating-characters.cpp",
           "sha": "ae1d4b84fc859a0a61453a63ce1725b1cf0fbec2",
           "lastSyncedAt": "2026-11-30T06:06:29.750Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "657",
+      "title": "Robot Return to Origin",
+      "slug": "robot-return-to-origin",
+      "problemName": "0657-robot-return-to-origin",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/robot-return-to-origin/",
+      "folderPath": "0657-robot-return-to-origin/",
+      "readmePath": "0657-robot-return-to-origin/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0657-robot-return-to-origin.cpp",
+          "path": "0657-robot-return-to-origin/0657-robot-return-to-origin.cpp",
+          "sha": "e25cf8eec2c2571f1cc2dfc3828453bb1765f1e4",
+          "lastSyncedAt": "2026-11-30T06:10:42.773Z"
         }
       ]
     }
